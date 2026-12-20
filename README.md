@@ -5,7 +5,7 @@ Undergraduate Researcher at **TACLab** (Prof. Jinu Gong)
 
 #### 🏆 Awards
 - **Grand Prize (Seoul Mayor's Award)**, 2026 Seoul Night Economy Hackathon (1st of 40 finalist teams) — [NightLog](https://github.com/Se0taeh0/NightLog)
-- **Grand Prize**, ICT INNOHACK 2026 (Southeast Region Innovation Hackathon, 1st of 22 teams) — [jangbogi](https://github.com/Se0taeh0/jangbogi)
+- **Grand Prize (Busan IT Industry Promotion Agency Award)**, ICT INNOHACK 2026 (Southeast Region Innovation Hackathon, 1st of 22 teams) — [jangbogi](https://github.com/Se0taeh0/jangbogi)
 
 #### 🛠 Featured
 | Project | What | Stack |
